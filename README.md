@@ -33,16 +33,19 @@ I like working with **bots, automation, web development, AI/ML, Minecraft relate
 
 AND 
 
-**Visitor Management With Calling Ai Agent**
+(1 society(300+ people))
+**Visitor Management With Calling Ai Agent, Website, Android Application and Whatsapp Notifications(also confirmations)**
 
 AND 
 
 **ERA-LMS-AUTO-SOLVER**: a public website anyone can use, check the answers for all upcomming/realtime/past tests/quizes(verified by 5-6 Ai Models), can auto submit/Sync the answers for ongoing tests/quizes using 6 Ai Models(logins using username and password)
 (Public soon)
+[currently working on 100% accurate answers(would work even if the teacher sets any random option/choice as a valid answer))
 
 AND
 
 **Fully Autonomus Ai Playing https://magicgarden.gg**:
+(bros grinding rn)
 
 AND 
 
@@ -50,6 +53,8 @@ AND
 Current Features:
 - Normal Calls, Messages.
 - Whatsapp Calls, Messages.
+- Apple Ai(can also use Chatgpt, endpoint responds with the Ai response)
+(eh idk ive stopped working on ts)
 
 <img width="905" height="4" alt="animated-line-image-0153 (1)" src="https://github.com/user-attachments/assets/e7449bc2-ac8e-48e3-984e-61f48ee9f410" />
 
