@@ -28,8 +28,8 @@ I like working with **bots, automation, web development, AI/ML, Minecraft relate
 
 # 🔭 What I'm Currently Working On
 
-**ERA-MKCL-DM-AUTO-COURSE** (https://harsh.run.place/): a Auto Course completer for ERA MKCL Design Thinking course.... auto watches(skips) the videos, Completes the Knowledge Check(Quizes), Submits the Practice Assignment and Assignment PDF's 
-(Public soon)
+(400+ USERS)
+**ERA-MKCL-DM-AUTO-COURSE** (https://harsh.run.place/): a Auto Course completer for ERA MKCL Design Thinking course.... auto watches(skips) the videos, Completes the Knowledge Check(Quizes), Submits the Practice Assignment and Assignment PDF's
 
 AND 
 
